@@ -1,0 +1,12 @@
+## Requirements
+
+This project requires the following Python libraries:
+
+- pandas (for data handling)
+- numpy (for numerical operations)
+- scikit-learn (for machine learning model)
+- matplotlib (for data visualization)
+
+Install all dependencies using:
+
+pip install pandas numpy scikit-learn matplotlib
